@@ -137,6 +137,65 @@ Script fails with permission errors (macOS/Linux)
 
 pyautogui needs permission to control your mouse and keyboard. You may need to grant "Accessibility" or "Input Monitoring" permissions to your terminal or code editor in your system's security settings.
 
+
+
+
+
+or read this
+
+
+Of course. Here are the installation commands and a concise, updated README file for your project.
+
+Installation Command
+Open your terminal or command prompt and run this single command to install all the necessary Python libraries:
+
+Bash
+
+pip install opencv-python numpy requests pywhatkit pyautogui
+AI Security Camera with WhatsApp Alerts 📹
+This Python script uses your webcam to detect objects in real-time with YOLOv3 and sends an instant security alert to your phone via WhatsApp when a specific object (like a "person") is found.
+
+🚀 Setup & Configuration
+1. Get the Code
+Clone this repository to your computer:
+
+Bash
+
+git clone https://github.com/UtkarshTripathiCv2/Securitycamerapart2.git
+cd Securitycamerapart2
+2. Install Libraries
+Use the pip command provided at the top of this document.
+
+3. Download the YOLOv3 Model
+The main model file, yolov3.weights, is too large for GitHub.
+
+Download yolov3.weights from Google Drive
+
+Place the downloaded yolov3.weights file in the same folder as APPUL.PY. The other model files (yolov3.cfg and coco.names) are already in the repository.
+
+4. Configure the Script
+Open the APPUL.PY file and edit the CONFIG section at the top:
+
+PHONE_NUMBER: This is the most important step. Change "+91IAMIRONMAN" to the recipient's full phone number, including the country code (e.g., "+911234567890"). Do not include spaces.
+
+▶️ How to Run
+Open WhatsApp Web: Log in to WhatsApp Web in your Google Chrome browser and keep the tab active.
+
+Run the script: Open a terminal in the project folder and run the command:
+
+Bash
+
+python APPUL.PY
+Monitor: A "Security Feed" window will open, showing your camera's view.
+
+Stop: To close the program, click on the feed window and press the 'q' key.
+
+⚙️ Troubleshooting
+Message Not Sending? If WhatsApp opens but the message doesn't send, your computer might be slow. Try increasing the BROWSER_LOAD_DELAY value inside the CONFIG dictionary in the script.
+
+
+
+
 Author
 Utkarsh Tripathi (@JacKALKI)
 
