@@ -1,5 +1,5 @@
 https://drive.google.com/drive/folders/1xj4Shv7RzdGfZBytM1vIjK7SAM4Eo0vO?usp=sharing
-go to this link and take the file paste in folder in which you are simulating
+go to this link and take the file paste in folder in which you are simulating  YOU WILL GET HERE YOLO WEIGHTS TAKE IT AND PLACE WHERE ABOVE FILES YOU HAVE PLACED
 
 
 
